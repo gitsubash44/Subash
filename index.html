@@ -264,55 +264,44 @@
             <h2>What I do</h2>
             <p class="skills-description" style="color: #bbb;">I work with a variety of technologies to build modern, scalable web applications and digital products.</p>
           </div>
-          <div class="row justify-content-center">
-            <div class="col-lg-12">
-              <div class="skills-grid d-flex flex-wrap justify-content-center">
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/html.png" alt="HTML" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">HTML</div>
-                </div>
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/th.webp" alt="Css" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">CSS</div>
-                </div>
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="https://static.vecteezy.com/system/resources/previews/067/565/470/non_2x/bootstrap-logo-rounded-free-png.png" alt="Bootstrap" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">BOOTSTRAP</div>
-                </div>
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/javascripts.webp" alt="Javascripts" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">JAVASCRIPT</div>
-                </div>
-
-
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/OIP.webp" alt="Java" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">Java</div>
-                </div>
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/download.webp" alt="Django" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">DJANGO</div>
-                </div>
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/OIP_1.webp" alt="Python" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">PYTHON</div>
-                </div>
-
-                <div class="skill-card m-3 text-center" style="background: #181818; border-radius: 16px; box-shadow: 0 4px 32px rgba(0,0,0,0.25); width: 220px; padding: 35px;">
-                  <img src="media/skills/jupyter.webp" alt="Jupyter" style="width:144px; height: 144px; object-fit:contain;" loading="lazy" decoding="async">
-                  <div class="mt-3" style="color:#fff; font-size:1.1rem;">JUPYTER</div>
-                </div>
-
-
-              </div>
-            </div>
+          <style>
+            .expertise-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+            .expertise-card { position: relative; min-height: 300px; padding: 38px 40px; overflow: hidden; border: 1px solid rgba(255,255,255,.09); border-radius: 18px; background: linear-gradient(145deg, #323232, #2c2c2c); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+            .expertise-card:hover { transform: translateY(-5px); border-color: rgba(236,236,236,.45); box-shadow: 0 18px 45px rgba(0,0,0,.2); }
+            .expertise-card-top { display: flex; justify-content: space-between; color: rgba(236,236,236,.59); font: 500 .75rem/1.2 monospace; letter-spacing: .08em; }
+            .expertise-card-top .expertise-arrow { font: 1.4rem/1 Arial, sans-serif; transition: transform .25s ease; }
+            .expertise-card:hover .expertise-arrow { transform: translate(4px, -2px); color: #ececec; }
+            .expertise-card h3 { margin: 28px 0 18px; color: #ffffff; font: 400 clamp(1.55rem, 2.4vw, 2rem)/1.2 Georgia, serif; }
+            .expertise-card p { max-width: 560px; margin: 0 0 24px; color: rgba(236,236,236,.78); font-size: .98rem; line-height: 1.65; }
+            .expertise-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+            .expertise-tags span { padding: 6px 11px; border: 1px solid rgba(255,255,255,.12); border-radius: 999px; color: rgba(236,236,236,.72); font: 500 .63rem/1.2 monospace; letter-spacing: .06em; text-transform: uppercase; }
+            @media (max-width: 767px) { .expertise-grid { grid-template-columns: 1fr; gap: 16px; } .expertise-card { min-height: auto; padding: 30px 26px; } }
+          </style>
+          <div class="expertise-grid">
+            <article class="expertise-card">
+              <div class="expertise-card-top"><span>01</span><span class="expertise-arrow" aria-hidden="true"></span></div>
+              <h3>Python &amp; Django Development</h3>
+              <p>Custom web applications built with Python and Django, designed to be reliable, maintainable, and ready to grow with your business.</p>
+              <div class="expertise-tags"><span>Python</span><span>Django</span><span>Web Apps</span></div>
+            </article>
+            <article class="expertise-card">
+              <div class="expertise-card-top"><span>02</span><span class="expertise-arrow" aria-hidden="true"></span></div>
+              <h3>Backend &amp; Data Solutions</h3>
+              <p>Well-structured server-side features and data-driven functionality that keep your website's core logic organized and dependable.</p>
+              <div class="expertise-tags"><span>Backend</span><span>Databases</span><span>Jupyter</span></div>
+            </article>
+            <article class="expertise-card">
+              <div class="expertise-card-top"><span>03</span><span class="expertise-arrow" aria-hidden="true"></span></div>
+              <h3>Technical SEO &amp; Optimization</h3>
+              <p>Search-friendly site structure and practical on-page improvements that make content easier for people and search engines to discover.</p>
+              <div class="expertise-tags"><span>Technical SEO</span><span>On-page SEO</span><span>Structure</span></div>
+            </article>
+            <article class="expertise-card">
+              <div class="expertise-card-top"><span>04</span><span class="expertise-arrow" aria-hidden="true"></span></div>
+              <h3>Responsive Frontend Development</h3>
+              <p>Clean, responsive interfaces that bring your web application to life and work smoothly across desktop, tablet, and mobile.</p>
+              <div class="expertise-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+            </article>
           </div>
         </div>
       </div>
